@@ -14,7 +14,7 @@ export default defineConfig({
     VitePWA({
       // 'prompt': a new version waits until the app asks the user (never mid-practice).
       registerType: 'prompt',
-      includeAssets: ['icons/apple-touch-icon.png', 'icons/icon.svg'],
+      includeAssets: ['icons/apple-touch-icon.png', 'icons/favicon-64.png'],
       manifest: {
         name: "מתמטיקה לכיתה ח'",
         short_name: "מתמטיקה ח'",

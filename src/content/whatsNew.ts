@@ -7,6 +7,11 @@ export interface WhatsNewEntry {
 
 export const WHATS_NEW: WhatsNewEntry[] = [
   {
+    version: '0.5.1',
+    date: '19.12.2026',
+    items: ['אייקון חדש לאפליקציה'],
+  },
+  {
     version: '0.5.0',
     date: '21.11.2026',
     items: [
